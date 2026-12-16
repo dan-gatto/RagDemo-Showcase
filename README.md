@@ -25,17 +25,9 @@ document."
 
 ## Screenshots
 
-**Answer from the document**
+**Answers from the document**
 
-![Answer from the document](answer.png)
-
-**Trap question – not in the document**
-
-![Trap question](trap.png)
-
-**System prompt**
-
-![System prompt](system-prompt.png)
+![Answers from the document](answers.png)
 
 ## Next steps
 
